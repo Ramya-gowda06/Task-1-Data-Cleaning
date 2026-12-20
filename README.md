@@ -32,7 +32,7 @@ This project focuses on cleaning and preprocessing the Customer Personality Anal
 - Visual Studio Code
 
 ## Files Included
-- `data/marketing_campaign.csv` – Original dataset
+- `marketing_campaign.csv` – Original dataset
 - `data_cleaning.py` – Python cleaning code
 - `cleaned_dataset.csv` – Cleaned dataset
 - `README.md` – Project documentation
